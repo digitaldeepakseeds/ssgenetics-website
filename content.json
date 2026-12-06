@@ -1,0 +1,2937 @@
+{
+  "site": {
+    "name": "SS Genetics India Pvt. Ltd.",
+    "shortName": "SS Genetics",
+    "brandName": "SS Genetics Seeds",
+    "tagline": "Cultivating Seeds For Growth & Prosperity.....",
+    "promotedBy": "Promoted By: Deepak Seeds Corporation",
+    "logo": "/images/ss-genetics-logo.png",
+    "logoAlt": "SS Genetics India Pvt. Ltd. Logo",
+    "favicon": "/images/ss-genetics-logo.png",
+    "seo": {
+      "title": "SS Genetics India Pvt. Ltd. | SS Genetics Seeds",
+      "description": "SS Genetics India Pvt. Ltd. (SS Genetics Seeds) — Cultivating Seeds For Growth & Prosperity..... Promoted by Deepak Seeds Corporation. Hybrid Vegetables, OP Vegetables, and Field Crops.",
+      "keywords": [
+        "SS Genetics India Pvt. Ltd.",
+        "SS Genetics Seeds",
+        "Deepak Seeds Corporation",
+        "Hybrid Vegetables",
+        "OP Vegetables",
+        "Field Crops",
+        "Agricultural Seeds",
+        "Hisar Haryana Seeds"
+      ],
+      "openGraph": {
+        "title": "SS Genetics India Pvt. Ltd. | Cultivating Seeds For Growth & Prosperity.....",
+        "description": "Explore our complete range of Hybrid Vegetables, OP Vegetables, and Field Crop seeds.",
+        "type": "website"
+      }
+    }
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about"
+    },
+    {
+      "label": "Team",
+      "href": "/teams"
+    },
+    {
+      "label": "Products",
+      "href": "/products"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/#contact"
+    }
+  ],
+  "navbar": {
+    "logoHref": "/",
+    "ctaButton": {
+      "label": "Explore Products",
+      "href": "/products"
+    },
+    "mobileCtaButton": {
+      "label": "Contact Us",
+      "href": "/#contact"
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": "Promoted By: Deepak Seeds Corporation",
+      "brandLabel": "SS Genetics Seeds",
+      "title": "SS Genetics India Pvt. Ltd.",
+      "tagline": "Cultivating Seeds For Growth & Prosperity.....",
+      "description": "High-yielding Hybrid Vegetables, Open-Pollinated (OP) Vegetables, and Field Crops — Hisar, Haryana.",
+      "primaryButton": {
+        "label": "Explore Product Catalog",
+        "href": "/products"
+      },
+      "secondaryButton": {
+        "label": "Contact Us",
+        "href": "#contact"
+      },
+      "highlightCard": {
+        "title": "SS Genetics Seeds",
+        "subtitle": "Cultivating Seeds For Growth & Prosperity.....",
+        "badges": [
+          {
+            "label": "Hybrid Vegetables",
+            "count": "48 Varieties"
+          },
+          {
+            "label": "OP Vegetables",
+            "count": "16 Varieties"
+          },
+          {
+            "label": "Field Crops",
+            "count": "16 Varieties"
+          }
+        ]
+      },
+      "images": {
+        "main": "/images/hero-agriculture.jpg",
+        "mainAlt": "Lush agricultural fields and vegetable crops — SS Genetics India Pvt. Ltd.",
+        "floatingLogo": "/images/ss-genetics-logo.png",
+        "floatingLogoAlt": "SS Genetics India Pvt. Ltd."
+      },
+      "scrollTarget": "#about"
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "title": "SS Genetics India Pvt. Ltd.",
+      "subtitle": "SS Genetics Seeds — Cultivating Seeds For Growth & Prosperity.....",
+      "promotedByLabel": "Promoted By",
+      "promotedByValue": "Deepak Seeds Corporation",
+      "headquartersLabel": "Corporate Office",
+      "headquartersAddress": "KHASRA 1178, KHEWAT 2285, 213, KHATONI 2679, SIRSA ROAD, HISAR-125001, HARYANA",
+      "paragraphs": [
+        "SS Genetics India Pvt. Ltd., operating under the brand SS Genetics Seeds and promoted by Deepak Seeds Corporation, is dedicated to cultivating seeds for growth and prosperity.",
+        "Our product portfolio spans 80 varieties across three core agricultural categories: Hybrid Vegetables, OP Vegetables, and Field Crops."
+      ],
+      "highlights": [
+        {
+          "title": "Brand Identity",
+          "description": "SS Genetics Seeds"
+        },
+        {
+          "title": "Promoted By",
+          "description": "Deepak Seeds Corporation"
+        },
+        {
+          "title": "Product Portfolio",
+          "description": "80 Varieties across 3 Categories"
+        }
+      ],
+      "companyHistory": "",
+      "establishedYear": "",
+      "missionStatement": "",
+      "visionStatement": "",
+      "founderDetails": "",
+      "certifications": [],
+      "achievements": [],
+      "image": "/images/about-agriculture.jpg",
+      "imageAlt": "Agronomist inspecting healthy vegetable seedlings and seeds",
+      "buildingImage": "/images/company-building.jpg",
+      "buildingImageAlt": "SS Genetics India Pvt. Ltd. Corporate Building, Hisar",
+      "button": {
+        "label": "Read More About Us",
+        "href": "/about"
+      }
+    },
+    "team": {
+      "eyebrow": "Our Team",
+      "title": "Leadership & Team",
+      "description": "Meet the founder and leadership behind SS Genetics India Pvt. Ltd. and Deepak Seeds Corporation.",
+      "emptyStateNotice": "Team directory is ready for your leadership and team member details.",
+      "placeholderCount": 3,
+      "placeholderLabels": {
+        "name": "Team Member Name",
+        "designation": "Designation / Role",
+        "description": "Profile description and agricultural expertise to be provided.",
+        "photo": "Photograph Placeholder"
+      },
+      "showMoreButton": {
+        "label": "View All Team Members",
+        "href": "/teams"
+      },
+      "cardActionLabel": "View Full Profile"
+    },
+    "products": {
+      "eyebrow": "Product Catalog",
+      "title": "Complete Seed Catalog",
+      "description": "Browse all 80 varieties from our official product brochure across Hybrid Vegetables, OP Vegetables, and Field Crops.",
+      "searchPlaceholder": "Search by crop name, variety code, or feature...",
+      "allCategoriesLabel": "All Categories",
+      "allCropsLabel": "All Crops",
+      "viewDetailsLabel": "View Specifications",
+      "closeModalLabel": "Close",
+      "remarksLabel": "Remarks",
+      "specificationsHeading": "Specifications",
+      "noResultsMessage": "No varieties match your current search or filter.",
+      "overviewDescription": "Explore our 80 seed varieties across Hybrid Vegetables, OP Vegetables, and Field Crops.",
+      "overviewButton": {
+        "label": "Explore Full Product Catalog",
+        "href": "/products"
+      },
+      "overviewCategoryButtonLabel": "Browse Category"
+    },
+    "contact": {
+      "eyebrow": "Contact Us",
+      "title": "Get In Touch With Us",
+      "description": "Connect with SS Genetics India Pvt. Ltd. for seed inquiries, dealership information, and customer support.",
+      "form": {
+        "fullNameLabel": "Full Name",
+        "fullNamePlaceholder": "Enter your full name",
+        "emailLabel": "Email Address",
+        "emailPlaceholder": "Enter your email address",
+        "phoneLabel": "Phone Number",
+        "phonePlaceholder": "Enter your phone number",
+        "subjectLabel": "Subject / Crop Inquiry",
+        "subjectPlaceholder": "e.g., Hybrid Tomato F1 SS-1339 inquiry",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Write your inquiry or message here...",
+        "submitButtonLabel": "Send Inquiry",
+        "staticNotice": "Frontend inquiry form ready. Backend integration pending — please contact us directly via Customer Care (141-35422919) or Email (ssgenetics39@gmail.com)."
+      },
+      "infoLabels": {
+        "company": "Company",
+        "promotedBy": "Promoted By",
+        "address": "Address",
+        "phone": "Customer Care",
+        "email": "Email",
+        "website": "Website"
+      },
+      "map": {
+        "title": "SS Genetics India Pvt. Ltd. — Hisar, Haryana",
+        "subtitle": "KHASRA 1178, KHEWAT 2285, 213, KHATONI 2679, SIRSA ROAD, HISAR-125001, HARYANA",
+        "embedUrl": "",
+        "image": "/images/company-building.jpg"
+      }
+    }
+  },
+  "team": {
+    "placeholderImage": "/placeholders/team-placeholder.png",
+    "members": [
+      {
+        "name": "Mr. Satish Kumar Yadav",
+        "designation": "Founder, Deepak Seeds Corporation",
+        "image": "/images/team/satish-kumar-yadav.jpg",
+        "imageAlt": "Mr. Satish Kumar Yadav — Founder, Deepak Seeds Corporation",
+        "description": "Mr. Satish Kumar Yadav is the proud founder of Deepak Seeds Corporation, established in 2013 in Jaipur. Belonging to a humble farmer family, he understands the soil, the struggle, and the soul of a farmer. He himself is a farmer at heart – a down-to-earth person whose roots are deeply connected to agriculture. His journey from the fields to founding one of Rajasthan’s trusted C&F and seed production houses is an inspiration. Known for his well-behaved nature, honesty, and humble personality, Mr. Yadav believes in building relationships before business. Under his visionary leadership, Deepak Seeds Corporation has grown with the core principle of ‘quality services’. His mission is simple – to provide genuine quality and timely service to our business associate and make Deepak Seeds Corporation a name synonymous with trust. Farming is not just his profession, it is his identity."
+      }
+    ]
+  },
+  "products": {
+    "categories": [
+      {
+        "id": "hybridVegetables",
+        "label": "Hybrid Vegetables",
+        "shortLabel": "Hybrid Vegetables",
+        "brochurePages": "Pages 2–7",
+        "description": "High-yielding F1 hybrid vegetable varieties engineered for vigour, fruit quality, and disease tolerance."
+      },
+      {
+        "id": "opVegetables",
+        "label": "OP Vegetables",
+        "shortLabel": "OP Vegetables",
+        "brochurePages": "Pages 8–9",
+        "description": "Open-pollinated vegetable varieties selected for adaptability, taste, and consistent field performance."
+      },
+      {
+        "id": "fieldCrops",
+        "label": "Field Crops",
+        "shortLabel": "Field Crops",
+        "brochurePages": "Pages 10–11",
+        "description": "Reliable hybrid and improved field crop seeds for Kharif, Rabi, and Summer cultivation."
+      }
+    ],
+    "hybridVegetables": [
+      {
+        "id": "hv-tomato-f1-ss-1339",
+        "crop": "Tomato",
+        "variety": "F1 SS-1339",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_01.jpg",
+        "imageAlt": "Tomato - F1 SS-1339",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Determinate"
+          },
+          {
+            "label": "Maturity",
+            "value": "50-60 days"
+          },
+          {
+            "label": "Fruit Shoulder",
+            "value": "Light Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "80-90 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Oval"
+          },
+          {
+            "label": "Fruit Firmness",
+            "value": "Good"
+          },
+          {
+            "label": "Disease tolerance",
+            "value": "TLCV"
+          }
+        ],
+        "remarks": "High yielding, tall determinate hybrid with profuse branching."
+      },
+      {
+        "id": "hv-tomato-f1-vivan",
+        "crop": "Tomato",
+        "variety": "F1 VIVAN",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_02.jpg",
+        "imageAlt": "Tomato - F1 VIVAN",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Semi-Determinate"
+          },
+          {
+            "label": "Maturity",
+            "value": "65-70 days"
+          },
+          {
+            "label": "Fruit Shoulder",
+            "value": "Attractive Red"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "90-100 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flat Round"
+          },
+          {
+            "label": "Fruit Firmness",
+            "value": "Excellent"
+          },
+          {
+            "label": "Disease tolerance",
+            "value": "TYLCV"
+          }
+        ],
+        "remarks": "Medium to early hybrid, Heat tolerance and good for long distance transportation"
+      },
+      {
+        "id": "hv-tomato-f1-ss-2156",
+        "crop": "Tomato",
+        "variety": "F1 SS-2156",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_03.jpg",
+        "imageAlt": "Tomato - F1 SS-2156",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Semi-Determinate"
+          },
+          {
+            "label": "Maturity",
+            "value": "60-70 days"
+          },
+          {
+            "label": "Fruit Shoulder",
+            "value": "Uniform Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "90-110 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flat Round"
+          },
+          {
+            "label": "Fruit Firmness",
+            "value": "Excellent"
+          },
+          {
+            "label": "Disease tolerance",
+            "value": "TYLCV"
+          }
+        ],
+        "remarks": "Medium to early hybrid, Heat tolerance and good for long distance transportation"
+      },
+      {
+        "id": "hv-tomato-f1-reyan",
+        "crop": "Tomato",
+        "variety": "F1 REYAN",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_04.jpg",
+        "imageAlt": "Tomato - F1 REYAN",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Indeterminate tall vigorous plants"
+          },
+          {
+            "label": "Maturity",
+            "value": "65-75 days"
+          },
+          {
+            "label": "Fruit Shoulder",
+            "value": "Red and glossy fruit"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "90-110 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Firm and uniform fruit size with excellent shelf life"
+          }
+        ],
+        "remarks": "Average (5 feet height) Hybrid can be planted in rainy season, as it has good disease tolerance"
+      },
+      {
+        "id": "hv-chilli-f1-sanvi",
+        "crop": "Chilli",
+        "variety": "F1-SANVI",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_05.jpg",
+        "imageAlt": "Chilli - F1-SANVI",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "3-5 Feet"
+          },
+          {
+            "label": "Days to 1st picking",
+            "value": "55-60 days after transplanting"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "16-18 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "1.5-1.6 cm"
+          },
+          {
+            "label": "Fruit Surface",
+            "value": "Wrinkled"
+          },
+          {
+            "label": "Fruit Colour-unripe",
+            "value": "Green"
+          },
+          {
+            "label": "Fruit Colour-ripe",
+            "value": "Red"
+          },
+          {
+            "label": "Pungency",
+            "value": "Low Pungent"
+          }
+        ],
+        "remarks": "Early in bearing, plants branch very well providing good flowering and fruit set. This hybrid with its high pungency is suitable for fresh green purpose. Easy harvesting."
+      },
+      {
+        "id": "hv-chilli-f1-soemya",
+        "crop": "Chilli",
+        "variety": "F1 SOEMYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_06.jpg",
+        "imageAlt": "Chilli - F1 SOEMYA",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "3-4 Feet"
+          },
+          {
+            "label": "Days to 1st picking",
+            "value": "50-55 days after transplanting"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "12-14 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "1-1.2 cm"
+          },
+          {
+            "label": "Fruit Surface",
+            "value": "Smooth"
+          },
+          {
+            "label": "Fruit Colour-unripe",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Fruit Colour-ripe",
+            "value": "Red"
+          },
+          {
+            "label": "Pungency",
+            "value": "Highly Pungent"
+          }
+        ],
+        "remarks": "It is a good for fresh market. It is suitable for rainy, mild winter seasons and good heat tolerance."
+      },
+      {
+        "id": "hv-chilli-f1-lavanya",
+        "crop": "Chilli",
+        "variety": "F1-LAVANYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_07.jpg",
+        "imageAlt": "Chilli - F1-LAVANYA",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "3-5 Feet"
+          },
+          {
+            "label": "Days to 1st picking",
+            "value": "55-60 days after transplanting"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "16-18 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "1.5-1.6 cm"
+          },
+          {
+            "label": "Fruit Surface",
+            "value": "Smooth"
+          },
+          {
+            "label": "Fruit Colour-unripe",
+            "value": "Green"
+          },
+          {
+            "label": "Fruit Colour-ripe",
+            "value": "Red"
+          },
+          {
+            "label": "Pungency",
+            "value": "Low Pungent"
+          }
+        ],
+        "remarks": "Early in bearing, plants branch very well providing good flowering and fruit set. This hybrid with its high pungency is suitable for fresh green purpose. Easy harvesting."
+      },
+      {
+        "id": "hv-chilli-f1-selana",
+        "crop": "Chilli",
+        "variety": "F1 SELANA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p02_08.jpg",
+        "imageAlt": "Chilli - F1 SELANA",
+        "brochurePage": 2,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "3-4 Feet"
+          },
+          {
+            "label": "Days to 1st picking",
+            "value": "50-55 days after transplanting"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "7-9 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "1-1.2 cm"
+          },
+          {
+            "label": "Fruit Surface",
+            "value": "Smooth"
+          },
+          {
+            "label": "Fruit Colour-unripe",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Fruit Colour-ripe",
+            "value": "Red"
+          },
+          {
+            "label": "Pungency",
+            "value": "Highly Pungent"
+          }
+        ],
+        "remarks": "It is a good for fresh market. It is suitable for rainy, mild winter seasons and good heat tolerance."
+      },
+      {
+        "id": "hv-watermelon-f1-honey-11",
+        "crop": "Watermelon",
+        "variety": "F1 HONEY 11",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_01.jpg",
+        "imageAlt": "Watermelon - F1 HONEY 11",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "60-65 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "3.5-7 kg."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Deep Green outside with red & Juicy flesh"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Ovel"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "12-13 %"
+          }
+        ],
+        "remarks": "An attractive oblong hybrid with good yield."
+      },
+      {
+        "id": "hv-watermelon-f1-ishita",
+        "crop": "Watermelon",
+        "variety": "F1 ISHITA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_02.jpg",
+        "imageAlt": "Watermelon - F1 ISHITA",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "60-65 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "4-6 kg."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Black outside with red & Juicy flesh"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Ovel"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "12-13 %"
+          }
+        ],
+        "remarks": "Easy to grow and good fruit setting"
+      },
+      {
+        "id": "hv-watermelon-f1-kamya",
+        "crop": "Watermelon",
+        "variety": "F1 KAMYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_03.jpg",
+        "imageAlt": "Watermelon - F1 KAMYA",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "80-85 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "7-10 kg."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Blackish Green, Deep red crispy flesh"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "11-12 %"
+          }
+        ],
+        "remarks": "Early maturing hybrid with vigorous vines that protects. Against sunburn."
+      },
+      {
+        "id": "hv-watermelon-f1-rubina",
+        "crop": "Watermelon",
+        "variety": "F1 RUBINA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_04.jpg",
+        "imageAlt": "Watermelon - F1 RUBINA",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "60-65 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "4-7 kg."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Black outside with red & Juicy flesh"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Ovel"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "12-13 %"
+          }
+        ],
+        "remarks": "Easy to grow and good fruit setting"
+      },
+      {
+        "id": "hv-bhindi-f1-sneha",
+        "crop": "Bhindi",
+        "variety": "F1 SNEHA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_05.jpg",
+        "imageAlt": "Bhindi - F1 SNEHA",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "4-5 Feet"
+          },
+          {
+            "label": "Branches",
+            "value": "Very Good"
+          },
+          {
+            "label": "Internodes",
+            "value": "Short"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "11-13 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Disease Tolerance",
+            "value": "YVMV Good Productivity"
+          },
+          {
+            "label": "Fruit yield",
+            "value": "Very High"
+          }
+        ],
+        "remarks": "Good Keeping Quality"
+      },
+      {
+        "id": "hv-bhindi-f1-benu",
+        "crop": "Bhindi",
+        "variety": "F1 BENU",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_06.jpg",
+        "imageAlt": "Bhindi - F1 BENU",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Plant Height",
+            "value": "3-5 Feet"
+          },
+          {
+            "label": "Branches",
+            "value": "Very Good"
+          },
+          {
+            "label": "Internodes",
+            "value": "Short"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "10-13 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Disease Tolerance",
+            "value": "YVMV Good Productivity"
+          },
+          {
+            "label": "Fruit yield",
+            "value": "Very High"
+          }
+        ],
+        "remarks": "Good Keeping Quality"
+      },
+      {
+        "id": "hv-bottle-gourd-f1-bbn-777",
+        "crop": "Bottle Gourd",
+        "variety": "F1 BBN-777",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_07.jpg",
+        "imageAlt": "Bottle Gourd - F1 BBN-777",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "50-55 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Long cylindrical"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "40-50 cm"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "800-1000 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          }
+        ],
+        "remarks": "Tender Flesh, High Yielding"
+      },
+      {
+        "id": "hv-bottle-gourd-f1-swara",
+        "crop": "Bottle Gourd",
+        "variety": "F1 SWARA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p03_08.jpg",
+        "imageAlt": "Bottle Gourd - F1 SWARA",
+        "brochurePage": 3,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "50-55 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Short Cylindrical"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-35 cm"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "500-700 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Green"
+          }
+        ],
+        "remarks": "Tender Flash, Very High Yielding"
+      },
+      {
+        "id": "hv-bottle-gourd-f1-kalyani",
+        "crop": "Bottle Gourd",
+        "variety": "F1 KALYANI",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_01.jpg",
+        "imageAlt": "Bottle Gourd - F1 KALYANI",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "40-45 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Lattu type"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "500-700 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Green Colour"
+          }
+        ],
+        "remarks": "High Yielding"
+      },
+      {
+        "id": "hv-bottle-gourd-f1-bhavya",
+        "crop": "Bottle Gourd",
+        "variety": "F1 BHAVYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_02.jpg",
+        "imageAlt": "Bottle Gourd - F1 BHAVYA",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "55-60 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flattish Round (white strips)"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "800-1000 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Uniform Green"
+          }
+        ],
+        "remarks": "Tender Flesh, High Yielding"
+      },
+      {
+        "id": "hv-cucumber-f1-rajat-21",
+        "crop": "Cucumber",
+        "variety": "F1 RAJAT-21",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_03.jpg",
+        "imageAlt": "Cucumber - F1 RAJAT-21",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Strong Plant with Dense Foliage"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "20-22 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "4 cm"
+          },
+          {
+            "label": "Days of Maturity",
+            "value": "35-40 Days"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "250-300 gm"
+          }
+        ],
+        "remarks": "Excellent Taste, CMV, PRSV, ZYMV Disease Resistance"
+      },
+      {
+        "id": "hv-cucumber-f1-arhan",
+        "crop": "Cucumber",
+        "variety": "F1 ARHAN",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_04.jpg",
+        "imageAlt": "Cucumber - F1 ARHAN",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Strong Plant with Dense Foliage"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Green Colour"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "17-19 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "4 cm"
+          },
+          {
+            "label": "Days of Maturity",
+            "value": "40-42 Days"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "180-200 gm"
+          }
+        ],
+        "remarks": "Plants are green with limited auxiliary leaves. Suitable for high density close planting."
+      },
+      {
+        "id": "hv-cucumber-f1-ss-5639",
+        "crop": "Cucumber",
+        "variety": "F1 SS-5639",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_05.jpg",
+        "imageAlt": "Cucumber - F1 SS-5639",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Beit Alpha type for open field cultivation"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Green (Seedless)"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "17-19 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "4 cm"
+          },
+          {
+            "label": "Days of Maturity",
+            "value": "35-40 days"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "150-200 gm"
+          }
+        ],
+        "remarks": "Excellent taste fruit are like beit alpha type, suitable indoor & open field cultivation"
+      },
+      {
+        "id": "hv-radish-f1-annu",
+        "crop": "Radish",
+        "variety": "F1 ANNU",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_06.jpg",
+        "imageAlt": "Radish - F1 ANNU",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "28-34 days from sowing"
+          },
+          {
+            "label": "Sowing time",
+            "value": "march to august"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-30 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "White"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Cylindrical"
+          }
+        ],
+        "remarks": "Tolerant to high temperature"
+      },
+      {
+        "id": "hv-bitter-gourd-f1-krash",
+        "crop": "Bitter Gourd",
+        "variety": "F1 KRASH",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_07.jpg",
+        "imageAlt": "Bitter Gourd - F1 KRASH",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "45-50 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Medium Smooth"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "15-16 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "3.8-4.5 cm"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100-120 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          }
+        ],
+        "remarks": "High yielding and suitable for long duration harvest"
+      },
+      {
+        "id": "hv-bitter-gourd-f1-charulata",
+        "crop": "Bitter Gourd",
+        "variety": "F1 CHARULATA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p04_08.jpg",
+        "imageAlt": "Bitter Gourd - F1 CHARULATA",
+        "brochurePage": 4,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "50-55 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Long Spindle"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "20-25 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "4-5 cm"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100-120 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          }
+        ],
+        "remarks": "Good for Long Distance Transportation"
+      },
+      {
+        "id": "hv-bitter-gourd-f1-ss-4015",
+        "crop": "Bitter Gourd",
+        "variety": "F1 SS-4015",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_01.jpg",
+        "imageAlt": "Bitter Gourd - F1 SS-4015",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "50-55 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Short Spindle"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "8-10 cms"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "30-50 gm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          }
+        ],
+        "remarks": "Very High Yield"
+      },
+      {
+        "id": "hv-ridge-gourd-f1-arohi",
+        "crop": "Ridge Gourd",
+        "variety": "F1 AROHI",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_02.jpg",
+        "imageAlt": "Ridge Gourd - F1 AROHI",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Days-1st harvest",
+            "value": "50-55 Days after sowing"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-30 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Green"
+          },
+          {
+            "label": "Seed Content",
+            "value": "Low"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "150-200 gm"
+          }
+        ],
+        "remarks": "Vigorous wine growth, Attractive strong ridges short internodes distance and high productive."
+      },
+      {
+        "id": "hv-sponge-gourd-f1-anaya",
+        "crop": "Sponge Gourd",
+        "variety": "F1 ANAYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_03.jpg",
+        "imageAlt": "Sponge Gourd - F1 ANAYA",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Days-1st harvest",
+            "value": "40-45 days after sowing"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-30 cm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Cylindrical"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "120-150 gm"
+          }
+        ],
+        "remarks": "Light Green good vigorous high yielding hybrid and it is. White seeded and heat tolerance."
+      },
+      {
+        "id": "hv-sponge-gourd-f1-samaya",
+        "crop": "Sponge Gourd",
+        "variety": "F1 SAMAYA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_04.jpg",
+        "imageAlt": "Sponge Gourd - F1 SAMAYA",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Days-1st harvest",
+            "value": "45-50 days from sowing"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-30 cm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Cylindrical"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "120-130 gm"
+          }
+        ],
+        "remarks": "Good yielding vigorous hybrid with 20-25 green fruit per plant vine."
+      },
+      {
+        "id": "hv-muskmelon-f1-madhurima",
+        "crop": "Muskmelon",
+        "variety": "F1 MADHURIMA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_05.jpg",
+        "imageAlt": "Muskmelon - F1 MADHURIMA",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "55-65 Days"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "1.25-1.5 kg"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Greenish White"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "12-14 %"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round to oval shape fine all round net"
+          }
+        ],
+        "remarks": "A vigorous plant habit, cantaloupe segment hybrid, A very high. yielding variety."
+      },
+      {
+        "id": "hv-muskmelon-f1-nyara",
+        "crop": "Muskmelon",
+        "variety": "F1 NYARA",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_06.jpg",
+        "imageAlt": "Muskmelon - F1 NYARA",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "55-60 Days"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "1-1.5 kg"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Orange Flesh"
+          },
+          {
+            "label": "Sweetness TSS",
+            "value": "12-14 %"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round to oval shape fine all round net"
+          }
+        ],
+        "remarks": "A vigorous plant habit, cantaloupe segment hybrid, A very high. yielding variety."
+      },
+      {
+        "id": "hv-pumpkin-f1-ss-2513",
+        "crop": "Pumpkin",
+        "variety": "F1 SS-2513",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_07.jpg",
+        "imageAlt": "Pumpkin - F1 SS-2513",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "80-90 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round to flattish round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Green with white dots"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "3-4 kg."
+          }
+        ],
+        "remarks": "It is a medium sized, high yielding hybrid."
+      },
+      {
+        "id": "hv-pumpkin-f1-ss-2525",
+        "crop": "Pumpkin",
+        "variety": "F1 SS-2525",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p05_08.jpg",
+        "imageAlt": "Pumpkin - F1 SS-2525",
+        "brochurePage": 5,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "80-90 days after sowing"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Long Dholki Type"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Green with white dots"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "3-4 kg."
+          }
+        ],
+        "remarks": "It is vigorous growing high yielding early maturing. Hybrid with yellowish flesh."
+      },
+      {
+        "id": "hv-pumpkin-f1-ss-2518",
+        "crop": "Pumpkin",
+        "variety": "F1 SS-2518",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_01.jpg",
+        "imageAlt": "Pumpkin - F1 SS-2518",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "75-80 days after sowing"
+          },
+          {
+            "label": "Fruit Hight",
+            "value": "11-12 cm"
+          },
+          {
+            "label": "Fruit Diameter",
+            "value": "20-22 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "2.5-3.5 kg."
+          }
+        ],
+        "remarks": "vigorous plant with strong fruit setting ability (3-4 fruits per plant)"
+      },
+      {
+        "id": "hv-squash-f1-17s51",
+        "crop": "Squash",
+        "variety": "F1 17S51",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_02.jpg",
+        "imageAlt": "Squash - F1 17S51",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Days-1st harvest",
+            "value": "35-40 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100-120 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          }
+        ],
+        "remarks": "This hybrid has short internodes and light green colour with white small spots . This is a Cue Ball Squash."
+      },
+      {
+        "id": "hv-squash-f1-super-21",
+        "crop": "Squash",
+        "variety": "F1 SUPER-21",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_03.jpg",
+        "imageAlt": "Squash - F1 SUPER-21",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Days-1st harvest",
+            "value": "40-45 days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100-120 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          }
+        ],
+        "remarks": "This hybrid has short internodes and light green colour with white small spots . This is a Cue Ball Squash."
+      },
+      {
+        "id": "hv-cabbage-f1-shivansh",
+        "crop": "Cabbage",
+        "variety": "F1 SHIVANSH",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_04.jpg",
+        "imageAlt": "Cabbage - F1 SHIVANSH",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "60-65 days"
+          },
+          {
+            "label": "Head Shape",
+            "value": "Round"
+          },
+          {
+            "label": "Head Colour",
+            "value": "Dark Green"
+          },
+          {
+            "label": "Head Weight",
+            "value": "800 to 1.2 kg."
+          }
+        ],
+        "remarks": "Excellent Field Holding"
+      },
+      {
+        "id": "hv-cabbage-f1-ss-50",
+        "crop": "Cabbage",
+        "variety": "F1 SS-50",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_05.jpg",
+        "imageAlt": "Cabbage - F1 SS-50",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Days of Maturity",
+            "value": "60-65 days"
+          },
+          {
+            "label": "Head Shape",
+            "value": "Globe Head"
+          },
+          {
+            "label": "Head Colour",
+            "value": "Medium Green"
+          },
+          {
+            "label": "Head Weight",
+            "value": "Around 1 to 1.2 Kg."
+          }
+        ],
+        "remarks": "Excellent Field Holding"
+      },
+      {
+        "id": "hv-cauliflower-f1-ss-2215",
+        "crop": "Cauliflower",
+        "variety": "F1 SS-2215",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_06.jpg",
+        "imageAlt": "Cauliflower - F1 SS-2215",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "75-85 days after Transpla"
+          },
+          {
+            "label": "Curd Shape",
+            "value": "Semi Dome Shape"
+          },
+          {
+            "label": "Curd Weight",
+            "value": "1-1.5 kg"
+          },
+          {
+            "label": "Curd Colour",
+            "value": "Pure White"
+          },
+          {
+            "label": "Season Suitability",
+            "value": "Winter"
+          }
+        ],
+        "remarks": "Very Good Covering Pure White With Excellen Quality"
+      },
+      {
+        "id": "hv-cauliflower-f1-ss-2415",
+        "crop": "Cauliflower",
+        "variety": "F1 SS-2415",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_07.jpg",
+        "imageAlt": "Cauliflower - F1 SS-2415",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "85-90 Days After Transplanting"
+          },
+          {
+            "label": "Curd Shape",
+            "value": "Dome"
+          },
+          {
+            "label": "Curd Weight",
+            "value": "0.8-1 kg"
+          },
+          {
+            "label": "Curd Colour",
+            "value": "Pure White"
+          }
+        ],
+        "remarks": "Pure White Head is Well Protected by its Strong Leaf Coverage"
+      },
+      {
+        "id": "hv-palak-f1-green-king",
+        "crop": "Palak",
+        "variety": "F1 GREEN KING",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p06_08.jpg",
+        "imageAlt": "Palak - F1 GREEN KING",
+        "brochurePage": 6,
+        "specifications": [
+          {
+            "label": "Plant Habit",
+            "value": "Upright, Vigorous Late Bolting"
+          },
+          {
+            "label": "Maturity",
+            "value": "40-45 DAYS"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "White Tender with green Leaf"
+          },
+          {
+            "label": "Fruiting Tenure",
+            "value": "8-9 Months"
+          }
+        ],
+        "remarks": "Suitable for long duration cutting can be served as raw salad"
+      },
+      {
+        "id": "hv-brinjal-ss-707",
+        "crop": "Brinjal",
+        "variety": "SS-707",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_01.jpg",
+        "imageAlt": "Brinjal - SS-707",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Bulb Shape"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Black"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "300 to 400gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color tolerant to wilt"
+      },
+      {
+        "id": "hv-brinjal-ss-black-star",
+        "crop": "Brinjal",
+        "variety": "SS-BLACK STAR",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_02.jpg",
+        "imageAlt": "Brinjal - SS-BLACK STAR",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Bulb Shape"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Black"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "60 to 80gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to wilt"
+      },
+      {
+        "id": "hv-brinjal-ss-5570",
+        "crop": "Brinjal",
+        "variety": "SS-5570",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_03.jpg",
+        "imageAlt": "Brinjal - SS-5570",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Bulb Shape"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "60 to 80gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to wilt"
+      },
+      {
+        "id": "hv-brinjal-arush",
+        "crop": "Brinjal",
+        "variety": "ARUSH",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_04.jpg",
+        "imageAlt": "Brinjal - ARUSH",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Oval"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Purple"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "120 to 150gm."
+          }
+        ],
+        "remarks": "High yielding variety, attractive fruit color, spiny, tolerant to wilt"
+      },
+      {
+        "id": "hv-brinjal-ss-706",
+        "crop": "Brinjal",
+        "variety": "SS-706",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_05.jpg",
+        "imageAlt": "Brinjal - SS-706",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Half Long"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Blackish Purple"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100 to 120 gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to wilt"
+      },
+      {
+        "id": "hv-capsicum-arush-r",
+        "crop": "Capsicum",
+        "variety": "ARUSH-R",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_06.jpg",
+        "imageAlt": "Capsicum - ARUSH-R",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Square Round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Red"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100 to 120 gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to virus"
+      },
+      {
+        "id": "hv-capsicum-arush-y",
+        "crop": "Capsicum",
+        "variety": "ARUSH-Y",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_07.jpg",
+        "imageAlt": "Capsicum - ARUSH-Y",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Square Round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Yellow"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100 to 120 gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to virus"
+      },
+      {
+        "id": "hv-capsicum-arush-g",
+        "crop": "Capsicum",
+        "variety": "ARUSH-G",
+        "category": "Hybrid Vegetables",
+        "image": "/images/products/p07_08.jpg",
+        "imageAlt": "Capsicum - ARUSH-G",
+        "brochurePage": 7,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "70-75 days after sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "2.5 to 3 feet"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Square Round"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Attractive Green"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "100 to 120 gm."
+          }
+        ],
+        "remarks": "High yielding variety,attractive fruit color, tolerant to virus"
+      }
+    ],
+    "opVegetables": [
+      {
+        "id": "op-bhindi-arushi",
+        "crop": "Bhindi",
+        "variety": "Arushi",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_01.jpg",
+        "imageAlt": "Bhindi - Arushi",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "35-40 DAYS"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "10-13 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Dark Green & Glossy Fruit"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Tall Medium Vigorous & YUMV"
+          }
+        ],
+        "remarks": "High Fruit yield with short inter nodes & good Branching"
+      },
+      {
+        "id": "op-carrot-siya-red",
+        "crop": "Carrot",
+        "variety": "Siya Red",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_02.jpg",
+        "imageAlt": "Carrot - Siya Red",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "80-90 D.A.S."
+          },
+          {
+            "label": "Fruit Length",
+            "value": "25-30 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Rosy Red"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "150-200 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Cylindrical Long Fruit"
+          }
+        ],
+        "remarks": "Attractive Rosy Red root & very thin core"
+      },
+      {
+        "id": "op-carrot-charvi",
+        "crop": "Carrot",
+        "variety": "Charvi",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_03.jpg",
+        "imageAlt": "Carrot - Charvi",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "85-100 D.A.S."
+          },
+          {
+            "label": "Fruit Length",
+            "value": "15-22 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Orange Colour Fruit"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "150-180 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Cylindrical Long Fruit"
+          }
+        ],
+        "remarks": "Attractive Orange & Uniform Roots"
+      },
+      {
+        "id": "op-onion-arnik",
+        "crop": "Onion",
+        "variety": "Arnik",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_04.jpg",
+        "imageAlt": "Onion - Arnik",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "100-110 D.A.T."
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "80-100 gm."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Copper Red"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flattish Round"
+          }
+        ],
+        "remarks": "Good keeping Quality & Good Holding Capacity"
+      },
+      {
+        "id": "op-onion-ss-4554",
+        "crop": "Onion",
+        "variety": "SS-4554",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_05.jpg",
+        "imageAlt": "Onion - SS-4554",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "100-110 D.A.T."
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "80-100 gm."
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Dark Red"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flattish Round"
+          }
+        ],
+        "remarks": "Good keeping Quality & Good for long Distance Transportation."
+      },
+      {
+        "id": "op-palak-ss-all-green",
+        "crop": "Palak",
+        "variety": "SS-All Green",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_06.jpg",
+        "imageAlt": "Palak - SS-All Green",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "40-50 Days after sowing first cutting"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Fresh Green"
+          }
+        ],
+        "remarks": "non-fibrous tender leaves, green lustrous colour, Multi cut"
+      },
+      {
+        "id": "op-gwar-39s39",
+        "crop": "Gwar",
+        "variety": "39S39",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_07.jpg",
+        "imageAlt": "Gwar - 39S39",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "55-60 Days after sowing"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "8-10 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Green"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Single Branch, Small pod, big seeded, tall plant."
+          }
+        ],
+        "remarks": "Plant are erect and bushy Good transportation and cookinng quality."
+      },
+      {
+        "id": "op-cowpea-shomti",
+        "crop": "Cowpea",
+        "variety": "Shomti",
+        "category": "OP Vegetables",
+        "image": "/images/products/p08_08.jpg",
+        "imageAlt": "Cowpea - Shomti",
+        "brochurePage": 8,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "65-70 DAYS"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "22-25 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Green"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Slendor pod with crisp texture"
+          }
+        ],
+        "remarks": "Plant are erect and bushy Good transportation and cookinng quality."
+      },
+      {
+        "id": "op-beans-falkan",
+        "crop": "Beans",
+        "variety": "Falkan",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_01.jpg",
+        "imageAlt": "Beans - Falkan",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "40-45 DAYS"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "13-15 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Bright dark green"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Attractive slender smooth pod"
+          }
+        ],
+        "remarks": "Plant are erect and bushy Good transportation and cookinng quality."
+      },
+      {
+        "id": "op-pole-beans-mradula",
+        "crop": "Pole Beans",
+        "variety": "Mradula",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_02.jpg",
+        "imageAlt": "Pole Beans - Mradula",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "50-55 DAYS"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "18-20 cm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Pods are lustrous, Green round & Stringless."
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Slendor pod with crisp texture"
+          }
+        ],
+        "remarks": "High Yielding, Good adaptability to high temperature."
+      },
+      {
+        "id": "op-peas-ss-8",
+        "crop": "Peas",
+        "variety": "SS-8",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_03.jpg",
+        "imageAlt": "Peas - SS-8",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "First Picking",
+            "value": "80-90 days after sowing"
+          },
+          {
+            "label": "Fruit Capacity",
+            "value": "Bear 9-11 seeds in pod"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "9-11 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          }
+        ],
+        "remarks": "Sweet in Taste"
+      },
+      {
+        "id": "op-peas-ss-10",
+        "crop": "Peas",
+        "variety": "SS-10",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_04.jpg",
+        "imageAlt": "Peas - SS-10",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "First Picking",
+            "value": "80-90 days after sowing"
+          },
+          {
+            "label": "Fruit Capacity",
+            "value": "Bear 9-12 seeds in pod"
+          },
+          {
+            "label": "Fruit Length",
+            "value": "9-11 cm"
+          },
+          {
+            "label": "Fruit Colour",
+            "value": "Light Green"
+          }
+        ],
+        "remarks": "Sweet in Taste"
+      },
+      {
+        "id": "op-tinda-lakshya",
+        "crop": "Tinda",
+        "variety": "Lakshya",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_05.jpg",
+        "imageAlt": "Tinda - Lakshya",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "40-45 Days after sowing"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "60-80 gm"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Light Green"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Flattish Round"
+          }
+        ],
+        "remarks": "Very vigorous in Growth, Good Keeping & Transport Quality"
+      },
+      {
+        "id": "op-coriander-sugandh",
+        "crop": "Coriander",
+        "variety": "Sugandh",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_06.jpg",
+        "imageAlt": "Coriander - Sugandh",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "35-40 Days after sowing first cutting"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Dark Green"
+          }
+        ],
+        "remarks": "Plants are bushy & multi cutting"
+      },
+      {
+        "id": "op-turnip-ss-temper",
+        "crop": "Turnip",
+        "variety": "SS-Temper",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_07.jpg",
+        "imageAlt": "Turnip - SS-Temper",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "35-40 Days after Sowing"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Greenish White"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "80-100 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Long Cylindrical"
+          }
+        ],
+        "remarks": "Sweet in Taste, Excellent Quality"
+      },
+      {
+        "id": "op-beetroot-royal-red",
+        "crop": "Beetroot",
+        "variety": "Royal Red",
+        "category": "OP Vegetables",
+        "image": "/images/products/p09_08.jpg",
+        "imageAlt": "Beetroot - Royal Red",
+        "brochurePage": 9,
+        "specifications": [
+          {
+            "label": "Maturity",
+            "value": "50-55 Days after Sowing"
+          },
+          {
+            "label": "Flesh Colour",
+            "value": "Dark Red Colour"
+          },
+          {
+            "label": "Fruit Weight",
+            "value": "120-150 gm"
+          },
+          {
+            "label": "Fruit Shape",
+            "value": "Smooth Globe Shape"
+          }
+        ],
+        "remarks": "Sweet in Taste & Excellent Quality"
+      }
+    ],
+    "fieldCrops": [
+      {
+        "id": "fc-bajra-shb-super-999",
+        "crop": "HY. BAJRA",
+        "variety": "SHB-SUPER-999",
+        "category": "Field Crops",
+        "image": "/images/products/p10_01.jpg",
+        "imageAlt": "HY. BAJRA - SHB-SUPER-999",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Time",
+            "value": "June to July (Kharif Season)"
+          },
+          {
+            "label": "Maturity Duration",
+            "value": "72–78 Days"
+          },
+          {
+            "label": "Earhead Length",
+            "value": "28–30 cm"
+          },
+          {
+            "label": "Number of Tillers",
+            "value": "4 to 5"
+          },
+          {
+            "label": "Plant Height",
+            "value": "215–245 cm"
+          },
+          {
+            "label": "Grain Quality",
+            "value": "Attractive grains, sweet and delicious"
+          },
+          {
+            "label": "Special Features",
+            "value": "High yielding variety, tolerant to diseases and resistant to lodging (falling over)"
+          }
+        ],
+        "remarks": "High yielding variety, tolerant to diseases and resistant to lodging (falling over)"
+      },
+      {
+        "id": "fc-bajra-lhb-999",
+        "crop": "HY. BAJRA",
+        "variety": "LHB-999",
+        "category": "Field Crops",
+        "image": "/images/products/p10_02.jpg",
+        "imageAlt": "HY. BAJRA - LHB-999",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Time",
+            "value": "June to July (Kharif Season)"
+          },
+          {
+            "label": "Maturity Duration",
+            "value": "72–75 Days"
+          },
+          {
+            "label": "Earhead Length",
+            "value": "25–30 cm"
+          },
+          {
+            "label": "Number of Tillers",
+            "value": "5 to 7"
+          },
+          {
+            "label": "Plant Height",
+            "value": "215–245 cm"
+          },
+          {
+            "label": "Grain Quality",
+            "value": "Medium-sized, shiny grains"
+          },
+          {
+            "label": "Special Features",
+            "value": "High yielding variety, tolerant to diseases and resistant to lodging (falling over)"
+          }
+        ],
+        "remarks": "High yielding variety, tolerant to diseases and resistant to lodging (falling over)"
+      },
+      {
+        "id": "fc-maize-ss-55m56",
+        "crop": "HY. MAIZE",
+        "variety": "SS-55M56",
+        "category": "Field Crops",
+        "image": "/images/products/p10_03.jpg",
+        "imageAlt": "HY. MAIZE - SS-55M56",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "Suitable for Kharif and Rabi Seasons"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "80–90 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "225 cm"
+          },
+          {
+            "label": "Cob Length",
+            "value": "22–25 cm"
+          },
+          {
+            "label": "Cob Appearance",
+            "value": "Attractive, well-filled cobs with shiny grains up to the tip"
+          },
+          {
+            "label": "Grain Colour",
+            "value": "Shiny Orange"
+          },
+          {
+            "label": "Cross Type",
+            "value": "Double Cross"
+          }
+        ],
+        "remarks": "Attractive, well-filled cobs with shiny grains up to the tip"
+      },
+      {
+        "id": "fc-maize-saaya",
+        "crop": "HY. MAIZE",
+        "variety": "SAAYA",
+        "category": "Field Crops",
+        "image": "/images/products/p10_04.jpg",
+        "imageAlt": "HY. MAIZE - SAAYA",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "Suitable for Kharif and Rabi"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "100–105 Days (Kharif), 105–110 Days (Rabi)"
+          },
+          {
+            "label": "Plant Height",
+            "value": "230–245 cm"
+          },
+          {
+            "label": "Cob Length",
+            "value": "24–28 cm"
+          },
+          {
+            "label": "Cob Appearance",
+            "value": "Attractive, well-filled cobs with shiny grains up to the tip"
+          },
+          {
+            "label": "Grain Colour",
+            "value": "Shiny Orange"
+          },
+          {
+            "label": "Cross Type",
+            "value": "Double Cross"
+          }
+        ],
+        "remarks": "Attractive, well-filled cobs with shiny grains up to the tip"
+      },
+      {
+        "id": "fc-maize-saaya-39",
+        "crop": "HY. MAIZE",
+        "variety": "SAAYA-39",
+        "category": "Field Crops",
+        "image": "/images/products/p10_05.jpg",
+        "imageAlt": "HY. MAIZE - SAAYA-39",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Season",
+            "value": "Suitable for Kharif and Rabi"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "105–115 Days (Kharif), 115–120 Days (Rabi)"
+          },
+          {
+            "label": "Plant Height",
+            "value": "230–240 cm"
+          },
+          {
+            "label": "Cob Length",
+            "value": "25–30 cm"
+          },
+          {
+            "label": "Cob Appearance",
+            "value": "Attractive, well-filled cobs with shiny kernels up to the tip"
+          },
+          {
+            "label": "Grain Colour",
+            "value": "Deep Orange and Shiny"
+          },
+          {
+            "label": "Cross Type",
+            "value": "Single Cross"
+          }
+        ],
+        "remarks": "Attractive, well-filled cobs with shiny kernels up to the tip"
+      },
+      {
+        "id": "fc-bajri-garima",
+        "crop": "BAJRI",
+        "variety": "GARIMA",
+        "category": "Field Crops",
+        "image": "/images/products/p10_06.jpg",
+        "imageAlt": "BAJRI - GARIMA",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "Summer and Kharif"
+          },
+          {
+            "label": "Crop Duration",
+            "value": "90–120 Days"
+          },
+          {
+            "label": "First Harvest",
+            "value": "35–45 Days After Sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "150–200 cm"
+          },
+          {
+            "label": "Protein Content",
+            "value": "12–16%"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-red-ssg-r-shyama",
+        "crop": "RED SSG",
+        "variety": "R-SHYAMA",
+        "category": "Field Crops",
+        "image": "/images/products/p10_07.jpg",
+        "imageAlt": "RED SSG - R-SHYAMA",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "Kharif and Summer"
+          },
+          {
+            "label": "First Harvest",
+            "value": "50–55 Days After Sowing"
+          },
+          {
+            "label": "Plant Height",
+            "value": "275–310 cm"
+          },
+          {
+            "label": "Crude Protein Content",
+            "value": "7.90%"
+          },
+          {
+            "label": "Brix Content",
+            "value": "13.5–14.5 (Highly Palatable Fodder)"
+          }
+        ],
+        "remarks": "Highly Palatable Fodder"
+      },
+      {
+        "id": "fc-white-ssg-w-krishna",
+        "crop": "WHITE SSG",
+        "variety": "W-KRISHNA",
+        "category": "Field Crops",
+        "image": "/images/products/p10_08.jpg",
+        "imageAlt": "WHITE SSG - W-KRISHNA",
+        "brochurePage": 10,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "Summer and Kharif Season"
+          },
+          {
+            "label": "Plant Height",
+            "value": "280–305 cm"
+          },
+          {
+            "label": "First Harvest",
+            "value": "40–50 Days After Sowing"
+          },
+          {
+            "label": "Number of Harvests",
+            "value": "4–5 Times"
+          },
+          {
+            "label": "Plant Characteristics",
+            "value": "Tall Plants with Broad Leaves"
+          },
+          {
+            "label": "Special Features",
+            "value": "Highly Palatable Animals Eat It with Great Preference"
+          }
+        ],
+        "remarks": "Highly Palatable Animals Eat It with Great Preference"
+      },
+      {
+        "id": "fc-jowar-nisha-11",
+        "crop": "JOWAR",
+        "variety": "NISHA-11",
+        "category": "Field Crops",
+        "image": "/images/products/p11_01.jpg",
+        "imageAlt": "JOWAR - NISHA-11",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "June to July"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "95–110 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "225–275 cm"
+          },
+          {
+            "label": "Cob Characteristics",
+            "value": "Open, Medium and Firm"
+          },
+          {
+            "label": "Grain Type",
+            "value": "Round, Large-Sized and Creamy-Coloured"
+          },
+          {
+            "label": "Protein Content",
+            "value": "11–12%"
+          },
+          {
+            "label": "Special Feature",
+            "value": "Good Yield Under Low Water Conditions"
+          }
+        ],
+        "remarks": "Good Yield Under Low Water Conditions"
+      },
+      {
+        "id": "fc-jowar-soya-gold",
+        "crop": "JOWAR",
+        "variety": "SOYA GOLD",
+        "category": "Field Crops",
+        "image": "/images/products/p11_02.jpg",
+        "imageAlt": "JOWAR - SOYA GOLD",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "June to July"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "90–105 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "230–240 cm"
+          },
+          {
+            "label": "Special Features",
+            "value": "Suitable for Both Grain and Fodder Production, Tolerant to Drought"
+          },
+          {
+            "label": "Yield",
+            "value": "Approximately 35–40 Quintals/ha (Grain) and 105–110 Quintals/ha (Fodder)"
+          }
+        ],
+        "remarks": "Suitable for Both Grain and Fodder Production, Tolerant to Drought"
+      },
+      {
+        "id": "fc-mustard-la-39",
+        "crop": "MUSTARD",
+        "variety": "LA-39",
+        "category": "Field Crops",
+        "image": "/images/products/p11_03.jpg",
+        "imageAlt": "MUSTARD - LA-39",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "15 September to November (Rabi)"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "130–145 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "100–135 cm"
+          },
+          {
+            "label": "Number of Seeds per Pod",
+            "value": "18–22"
+          },
+          {
+            "label": "Seed Colour and Size",
+            "value": "Black, Bold Seeds"
+          },
+          {
+            "label": "Oil Content",
+            "value": "42–44%"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-mustard-ss-1546",
+        "crop": "MUSTARD",
+        "variety": "SS-1546",
+        "category": "Field Crops",
+        "image": "/images/products/p11_04.jpg",
+        "imageAlt": "MUSTARD - SS-1546",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "15 September to November (Rabi)"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "115–125 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "125–135 cm"
+          },
+          {
+            "label": "Pod Length",
+            "value": "12–15 cm"
+          },
+          {
+            "label": "Seed Colour and Size",
+            "value": "Yellow, Medium to Large-Sized Seeds"
+          },
+          {
+            "label": "Oil Content",
+            "value": "40–42%"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-wheat-vedika",
+        "crop": "WHEAT",
+        "variety": "VEDIKA",
+        "category": "Field Crops",
+        "image": "/images/products/p11_05.jpg",
+        "imageAlt": "WHEAT - VEDIKA",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "November to December (Rabi)"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "100 to 110 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "85–95 cm"
+          },
+          {
+            "label": "Earhead Colour",
+            "value": "Shiny Green"
+          },
+          {
+            "label": "Seed Colour",
+            "value": "Golden and Shiny"
+          },
+          {
+            "label": "Protein Content",
+            "value": "10–12%"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-wheat-rubi",
+        "crop": "WHEAT",
+        "variety": "RUBI",
+        "category": "Field Crops",
+        "image": "/images/products/p11_06.jpg",
+        "imageAlt": "WHEAT - RUBI",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "November to December (Rabi)"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "110 to 130 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "85–95 cm"
+          },
+          {
+            "label": "Earhead Colour",
+            "value": "Shiny Green"
+          },
+          {
+            "label": "Seed Colour",
+            "value": "Golden and Shiny"
+          },
+          {
+            "label": "Protein Content",
+            "value": "10–12%"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-moong-devraj",
+        "crop": "MOONG",
+        "variety": "DEVRAJ",
+        "category": "Field Crops",
+        "image": "/images/products/p11_07.jpg",
+        "imageAlt": "MOONG - DEVRAJ",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Season",
+            "value": "Summer and Kharif Season"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "60–65 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "55–65 cm"
+          },
+          {
+            "label": "Pod Length",
+            "value": "12–15 cm"
+          },
+          {
+            "label": "Number of Seeds per Pod",
+            "value": "12–15"
+          },
+          {
+            "label": "Seed Colour",
+            "value": "Green and Shiny"
+          }
+        ],
+        "remarks": ""
+      },
+      {
+        "id": "fc-cumin-ss-40c44",
+        "crop": "CUMIN",
+        "variety": "SS-40C44",
+        "category": "Field Crops",
+        "image": "/images/products/p11_08.jpg",
+        "imageAlt": "CUMIN - SS-40C44",
+        "brochurePage": 11,
+        "specifications": [
+          {
+            "label": "Sowing Period",
+            "value": "November to December (Rabi)"
+          },
+          {
+            "label": "Maturity Period",
+            "value": "110–120 Days"
+          },
+          {
+            "label": "Plant Height",
+            "value": "35–45 cm"
+          },
+          {
+            "label": "Number of Branches",
+            "value": "More"
+          },
+          {
+            "label": "Seed Colour and Shape",
+            "value": "Large, Shiny and Oval Seeds"
+          },
+          {
+            "label": "Special Features",
+            "value": "Higher Production, Resistance to Wilt and Root Rot Disease, Higher Oil Content"
+          }
+        ],
+        "remarks": "Higher Production, Resistance to Wilt and Root Rot Disease, Higher Oil Content"
+      }
+    ]
+  },
+  "contact": {
+    "company": "SS GENETICS INDIA PVT. LTD.",
+    "promotedBy": "DEEPAK SEEDS CORPORATION",
+    "address": "KHASRA 1178, KHEWAT 2285, 213, KHATONI 2679, SIRSA ROAD, HISAR-125001, HARYANA",
+    "phone": "141-35422919",
+    "email": "ssgenetics39@gmail.com",
+    "website": "ssgenetics.in",
+    "websiteUrl": "https://ssgenetics.in",
+    "hours": "",
+    "socials": []
+  },
+  "footer": {
+    "logo": "/images/ss-genetics-logo.png",
+    "logoAlt": "SS Genetics India Pvt. Ltd.",
+    "quickLinksTitle": "Navigation",
+    "categoriesTitle": "Seed Categories",
+    "contactTitle": "Contact Details",
+    "socialsTitle": "Connect",
+    "copyrightText": "© 2026 SS Genetics India Pvt. Ltd. Promoted By: Deepak Seeds Corporation."
+  },
+  "aboutPage": {
+    "hero": {
+      "badge": "Promoted By: Deepak Seeds Corporation",
+      "title": "About SS Genetics India Pvt. Ltd.",
+      "description": "SS Genetics Seeds — Cultivating Seeds For Growth & Prosperity....."
+    },
+    "detailsHeading": "Company Profile & Future Details",
+    "emptyFieldLabel": "Details to be provided later"
+  },
+  "teamPage": {
+    "hero": {
+      "badge": "Leadership & Specialists",
+      "title": "Our Team",
+      "description": "Meet the leadership and agricultural specialists driving SS Genetics India Pvt. Ltd."
+    },
+    "detailsHeading": "Team Directory"
+  },
+  "productsPage": {
+    "hero": {
+      "badge": "Official Seed Catalog",
+      "title": "Complete Product Catalog",
+      "description": "Browse all 80 varieties across Hybrid Vegetables, OP Vegetables, and Field Crops with complete specifications."
+    }
+  }
+}
