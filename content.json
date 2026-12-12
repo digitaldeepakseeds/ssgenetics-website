@@ -46,6 +46,10 @@
       "href": "/products"
     },
     {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
       "label": "Contact Us",
       "href": "/#contact"
     }
@@ -212,6 +216,16 @@
         "subtitle": "KHASRA 1178, KHEWAT 2285, 213, KHATONI 2679, SIRSA ROAD, HISAR-125001, HARYANA",
         "embedUrl": "",
         "image": "/images/company-building.jpg"
+      }
+    },
+    "gallery": {
+      "eyebrow": "Field Gallery",
+      "title": "Our Gallery",
+      "description": "Field trials, farmer visits, and crop harvests from SS Genetics Seeds.",
+      "previewCount": 4,
+      "viewAllButton": {
+        "label": "View Full Gallery",
+        "href": "/gallery"
       }
     }
   },
@@ -2940,5 +2954,71 @@
       "title": "Complete Product Catalog",
       "description": "Browse all 80 varieties across Hybrid Vegetables, OP Vegetables, and Field Crops with complete specifications."
     }
+  },
+  "galleryPage": {
+    "hero": {
+      "badge": "Field Visits & Crop Highlights",
+      "title": "Photo Gallery",
+      "description": "Explore field demonstrations, farmer engagements, and crop performance across our seed varieties."
+    },
+    "emptyStateMessage": "Gallery photos will be added here soon."
+  },
+  "gallery": {
+    "items": [
+      {
+        "id": "gallery-01",
+        "image": "/images/gallery/gallery-01.jpg",
+        "alt": "Farmers inspecting watermelon harvest in the field",
+        "caption": "Farmers inspecting watermelon harvest in the field"
+      },
+      {
+        "id": "gallery-02",
+        "image": "/images/gallery/gallery-02.jpg",
+        "alt": "Healthy squash crop growth and flowering",
+        "caption": "Healthy squash crop growth and flowering"
+      },
+      {
+        "id": "gallery-04",
+        "image": "/images/gallery/gallery-04.jpg",
+        "alt": "Hybrid Chilli F1 Soemya field demonstration",
+        "caption": "Hybrid Chilli F1 Soemya field demonstration"
+      },
+      {
+        "id": "gallery-05",
+        "image": "/images/gallery/gallery-05.jpg",
+        "alt": "Hybrid Chilli F1 Soemya high-bearing plants",
+        "caption": "Hybrid Chilli F1 Soemya high-bearing plants"
+      },
+      {
+        "id": "gallery-06",
+        "image": "/images/gallery/gallery-06.jpg",
+        "alt": "Hybrid Watermelon Rubina field harvest",
+        "caption": "Hybrid Watermelon Rubina field harvest"
+      },
+      {
+        "id": "gallery-07",
+        "image": "/images/gallery/gallery-07.jpg",
+        "alt": "F1 Hybrid Squash Super-21 crop yield",
+        "caption": "F1 Hybrid Squash Super-21 crop yield"
+      },
+      {
+        "id": "gallery-08",
+        "image": "/images/gallery/gallery-08.jpg",
+        "alt": "Hybrid Watermelon Rubina sliced fruit quality",
+        "caption": "Hybrid Watermelon Rubina sliced fruit quality"
+      },
+      {
+        "id": "gallery-09",
+        "image": "/images/gallery/gallery-09.jpg",
+        "alt": "Farmers with Hybrid Chilli harvest in the field",
+        "caption": "Farmers with Hybrid Chilli harvest in the field"
+      },
+      {
+        "id": "gallery-10",
+        "image": "/images/gallery/gallery-10.jpg",
+        "alt": "Freshly harvested round squash produce",
+        "caption": "Freshly harvested round squash produce"
+      }
+    ]
   }
 }

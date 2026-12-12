@@ -8,6 +8,7 @@ import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
 import { Team } from "@/components/sections/Team";
 import { ProductsOverview } from "@/components/sections/ProductsOverview";
+import { GalleryOverview } from "@/components/sections/GalleryOverview";
 import { Contact } from "@/components/sections/Contact";
 
 export function HomePage() {
@@ -26,6 +27,7 @@ export function HomePage() {
           <About />
           <Team />
           <ProductsOverview />
+          <GalleryOverview />
           <Contact />
         </main>
         <Footer />

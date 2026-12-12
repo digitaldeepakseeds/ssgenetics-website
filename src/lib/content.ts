@@ -59,6 +59,13 @@ export interface SocialLink {
   href: string;
 }
 
+export interface GalleryItem {
+  id: string;
+  image: string;
+  alt?: string;
+  caption?: string;
+}
+
 export interface SiteContent {
   site: {
     name: string;
@@ -162,6 +169,13 @@ export interface SiteContent {
       specificationsHeading: string;
       noResultsMessage: string;
     };
+    gallery: {
+      eyebrow: string;
+      title: string;
+      description: string;
+      previewCount: number;
+      viewAllButton: ActionLink;
+    };
     contact: {
       eyebrow: string;
       title: string;
@@ -219,6 +233,17 @@ export interface SiteContent {
       title: string;
       description: string;
     };
+  };
+  galleryPage: {
+    hero: {
+      badge: string;
+      title: string;
+      description: string;
+    };
+    emptyStateMessage: string;
+  };
+  gallery: {
+    items: GalleryItem[];
   };
   team: {
     placeholderImage: string;
