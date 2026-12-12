@@ -38,7 +38,7 @@
       "href": "/about"
     },
     {
-      "label": "Team",
+      "label": "Founder",
       "href": "/teams"
     },
     {
@@ -145,8 +145,8 @@
       }
     },
     "team": {
-      "eyebrow": "Our Team",
-      "title": "Leadership & Team",
+      "eyebrow": "Our Founders",
+      "title": "Our Founders",
       "description": "Meet the founder and leadership behind SS Genetics India Pvt. Ltd. and Deepak Seeds Corporation.",
       "emptyStateNotice": "Team directory is ready for your leadership and team member details.",
       "placeholderCount": 3,
@@ -157,7 +157,7 @@
         "photo": "Photograph Placeholder"
       },
       "showMoreButton": {
-        "label": "View All Team Members",
+        "label": "View All Founders",
         "href": "/teams"
       },
       "cardActionLabel": "View Full Profile"
@@ -218,6 +218,13 @@
   "team": {
     "placeholderImage": "/placeholders/team-placeholder.png",
     "members": [
+      {
+        "name": "Mr. Ramkaran Yadav",
+        "designation": "Founder, SS Genetics",
+        "image": "/images/team/ramkaran-yadav.jpg",
+        "imageAlt": "Mr. Ramkaran Yadav — Founder, SS Genetics",
+        "description": "Mr. Ramkaran Yadav is the Founder of SS Genetics, bringing together a diverse professional background in pharmacy, business management, and agriculture. With experience in the pharmaceutical field and involvement in the C&F business, he combines knowledge across multiple sectors. His farming background further adds to his understanding of agriculture and its practices. Driven by a multidisciplinary perspective, he leads SS Genetics with a foundation of varied industry experience and practical knowledge."
+      },
       {
         "name": "Mr. Satish Kumar Yadav",
         "designation": "Founder, Deepak Seeds Corporation",
@@ -2922,10 +2929,10 @@
   "teamPage": {
     "hero": {
       "badge": "Leadership & Specialists",
-      "title": "Our Team",
+      "title": "Our Founders",
       "description": "Meet the leadership and agricultural specialists driving SS Genetics India Pvt. Ltd."
     },
-    "detailsHeading": "Team Directory"
+    "detailsHeading": "Founders Directory"
   },
   "productsPage": {
     "hero": {
